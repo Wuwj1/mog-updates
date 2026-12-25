@@ -1,6 +1,6 @@
 {
-  "version": "1.0.12",
+  "version": "1.0.13",
   "url": "https://raw.githubusercontent.com/Wuwj1/mog-updates/main/releases/MasterOfGarden_Offline_Update.exe",
-  "sha256": "81FB4FDF6932339653FAE4E3F7206A7A3A885403C77055E292A17979FE917770",
-  "notes": "离线版 v1.0.12：修复管理员启动导致 PostgreSQL 拒绝运行。启动器检测到管理员权限会自动通过桌面用户令牌降权重启；保留安装目录选择页。"
+  "sha256": "28CA303AA723DB9B28AD989ED323A65B0EF73F9B89376BA4DE07149D8B2F918A",
+  "notes": "v1.0.13：改用独立安装器标识且不生成卸载项，防止覆盖更新时误卸载原版完整文件；保留路径选择和自动降权启动。"
 }
