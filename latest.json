@@ -1,6 +1,6 @@
 {
-  "version": "1.0.10",
-  "url": "https://github.com/Wuwj1/mog-updates/releases/download/v1.0.10/MasterOfGarden_Offline_Update_v1.0.10.exe",
-  "sha256": "CC892108F6F02A8E0754E9EEC60F4310801645A49FE8D56A2A99AA5FFE6537A4",
-  "notes": "离线版 v1.0.10：修复空数据库玩家延迟绑定；安装后自动部署本地服务并启动游戏；只需下载此增量更新，不覆盖账号存档。"
+    "version":  "1.0.10",
+    "url":  "https://wuwj1.github.io/mog-updates/releases/MasterOfGarden_Offline_Update_v1.0.10.exe",
+    "sha256":  "CC892108F6F02A8E0754E9EEC60F4310801645A49FE8D56A2A99AA5FFE6537A4",
+    "notes":  "离线版 v1.0.10：修复空数据库玩家延迟绑定；安装后自动部署本地服务并启动游戏；只需下载此增量更新，不覆盖账号存档。"
 }
