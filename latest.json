@@ -1,6 +1,6 @@
 {
-  "version": "1.0.11",
-  "url": "https://raw.githubusercontent.com/Wuwj1/mog-updates/main/releases/MasterOfGarden_Offline_Update_v1.0.11.exe",
-  "sha256": "1340D7A4771BD21FE5E8C4D46DAB6CDF8213A237BB60D9E6678779E5E2EF1C00",
-  "notes": "离线版 v1.0.11：安装时显式显示目录选择页，可选择已有的 MasterOfGarden_Offline 根目录；不再自动跳过路径选择。修复空数据库玩家延迟绑定并自动部署启动。"
+  "version": "1.0.12",
+  "url": "https://raw.githubusercontent.com/Wuwj1/mog-updates/main/releases/MasterOfGarden_Offline_Update.exe",
+  "sha256": "81FB4FDF6932339653FAE4E3F7206A7A3A885403C77055E292A17979FE917770",
+  "notes": "离线版 v1.0.12：修复管理员启动导致 PostgreSQL 拒绝运行。启动器检测到管理员权限会自动通过桌面用户令牌降权重启；保留安装目录选择页。"
 }
