@@ -342,10 +342,10 @@
     ]
   },
   "new_user_installer": {
-    "url": "https://github.com/Wuwj1/mog-updates/releases/download/installer-2.0.6/MasterOfGarden_Installer.exe",
-    "sha256": "a3fecb0f99cf2d1bf13aef49ac5ab8bf543d1118cb7087e80947fa6e87803e78",
-    "size": 9094563,
-    "release_page": "https://github.com/Wuwj1/mog-updates/releases/tag/installer-2.0.6",
-    "notes": "新增暂停下载/继续下载；支持任意盘符资源目录及无D盘虚拟映射"
+    "url": "https://github.com/Wuwj1/mog-updates/releases/download/installer-2.0.7/MasterOfGarden_Installer.exe",
+    "sha256": "0b0af7e2773a69776f8d24111a59e6b308227f72f9ab6660979d2b454661859c",
+    "size": 9096689,
+    "release_page": "https://github.com/Wuwj1/mog-updates/releases/tag/installer-2.0.7",
+    "notes": "下载安装完成后自动创建桌面和开始菜单游戏快捷方式并立即启动"
   }
 }
