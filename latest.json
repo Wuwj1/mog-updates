@@ -1,12 +1,12 @@
 {
-  "version": "2.0.3",
-  "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.3/MasterOfGarden_Update.exe",
-  "sha256": "f53864fd82273487db385af311ff0d5a7963b02d6512ccc2b2e09513c0dd8149",
+  "version": "2.0.4",
+  "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.4/MasterOfGarden_Update.exe",
+  "sha256": "c0e972ba469594fbad5c5d542543d103c8581f164dcad44dbfac98c7308c0135",
   "release_page": "https://github.com/Wuwj1/mog-updates/releases/tag/v2.0.0",
   "format": "launcher-self-update",
   "notes": "",
   "full_install_version": "2.0.0",
   "full_install_release_page": "https://github.com/Wuwj1/mog-updates/releases/tag/v2.0.0",
-  "launcher_sha256": "60fe471374f66972d068144971a62da162b3da275794865657096139f0a6e55e",
-  "release_title": "发现新版本 2.0.3"
+  "launcher_sha256": "b9e86e5331a5982de186cc227ef8e30580bf09841ce9469b5f4aa2b984a5167a",
+  "release_title": "发现新版本 2.0.4"
 }
