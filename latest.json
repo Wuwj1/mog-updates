@@ -4,8 +4,9 @@
   "sha256": "9bc44bf70f302d41e1374bad5ccfaf6e314cf19a8ba1dbba7d1eae9cbf10e44f",
   "release_page": "https://github.com/Wuwj1/mog-updates/releases/tag/v2.0.0",
   "format": "launcher-bootstrap",
-  "notes": "v2.0.2：安装固定启动器 MasterOfGardenLauncher.exe，桌面与开始菜单快捷方式改为启动器；内置事件404修复与版本记录。以后打开启动器自动检查更新、下载校验并静默安装，随后自动启动游戏。",
+  "notes": "",
   "full_install_version": "2.0.0",
   "full_install_release_page": "https://github.com/Wuwj1/mog-updates/releases/tag/v2.0.0",
-  "launcher_sha256": "60fe471374f66972d068144971a62da162b3da275794865657096139f0a6e55e"
+  "launcher_sha256": "60fe471374f66972d068144971a62da162b3da275794865657096139f0a6e55e",
+  "release_title": "发现新版本 2.0.2"
 }
