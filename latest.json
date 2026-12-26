@@ -342,9 +342,10 @@
     ]
   },
   "new_user_installer": {
-    "url": "https://github.com/Wuwj1/mog-updates/releases/download/installer-2.0.4/MasterOfGarden_Installer.exe",
-    "sha256": "50fdeea277471f36376ebaf71bae95ec95308c9c9ab1c5b9c3e872b58ad2bf6c",
-    "size": 9095572,
-    "release_page": "https://github.com/Wuwj1/mog-updates/releases/tag/installer-2.0.4"
+    "url": "https://github.com/Wuwj1/mog-updates/releases/download/installer-2.0.5/MasterOfGarden_Installer.exe",
+    "sha256": "7f045c832816d8545a4ddda84d4d970e58800bb5dde2809194bf3015fd289409",
+    "size": 9095669,
+    "release_page": "https://github.com/Wuwj1/mog-updates/releases/tag/installer-2.0.5",
+    "notes": "无D盘电脑自动使用SUBST映射并持久化，修复WinError 3"
   }
 }
