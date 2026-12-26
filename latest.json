@@ -1,12 +1,12 @@
 {
-  "version": "2.0.0",
-  "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup.exe",
-  "sha256": "e7601520e05d33725db152ec641fc12a068b759b50ec9f7c25df0da2a5155d71",
+  "version": "2.0.1",
+  "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.1/MasterOfGarden_Hotfix.exe",
+  "sha256": "8ff88dfa6cb5e348f563a1bc182e5a28efbed4dcb3fd28eee1dce48c066fc001",
   "release_page": "https://github.com/Wuwj1/mog-updates/releases/tag/v2.0.0",
-  "format": "multi-part-inno",
+  "format": "hotfix-inno",
   "parts": 54,
   "total_bytes": 15801287340,
-  "notes": "台服离线版 2.0.0：自包含官方资源缓存；全新目录自动部署；本地首次登录自动创号。请把全部 Setup.exe 与 Setup-1.bin 至 Setup-53.bin 和 SHA256SUMS.txt 下载到同一目录校验后安装。",
+  "notes": "v2.0.1 热修：修复点击部分活动横幅时 /event/eventtop 返回404导致“发生错误，即将返回标题画面”。有效活动继续使用官方配置，快照中缺失的未来活动以安全空状态打开，不再把客户端踢回标题。请先退出游戏，再运行热修补丁覆盖到原离线版目录并自动重启。",
   "assets": [
     {
       "name": "MasterOfGarden_Offline_Setup.exe",
@@ -332,5 +332,7 @@
       "sha256": "0dcb0fabd41dd3541c90712b69845a54f7cefce7d3e80c022e632ed45ff5ec20",
       "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-9.bin"
     }
-  ]
+  ],
+  "full_install_version": "2.0.0",
+  "full_install_release_page": "https://github.com/Wuwj1/mog-updates/releases/tag/v2.0.0"
 }
