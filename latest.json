@@ -340,5 +340,11 @@
         "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-9.bin"
       }
     ]
+  },
+  "new_user_installer": {
+    "url": "https://github.com/Wuwj1/mog-updates/releases/download/installer-2.0.4/MasterOfGarden_Installer.exe",
+    "sha256": "50fdeea277471f36376ebaf71bae95ec95308c9c9ab1c5b9c3e872b58ad2bf6c",
+    "size": 9095572,
+    "release_page": "https://github.com/Wuwj1/mog-updates/releases/tag/installer-2.0.4"
   }
 }
