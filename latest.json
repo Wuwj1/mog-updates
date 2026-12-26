@@ -8,5 +8,337 @@
   "full_install_version": "2.0.0",
   "full_install_release_page": "https://github.com/Wuwj1/mog-updates/releases/tag/v2.0.0",
   "launcher_sha256": "b9e86e5331a5982de186cc227ef8e30580bf09841ce9469b5f4aa2b984a5167a",
-  "release_title": "发现新版本 2.0.4"
+  "release_title": "发现新版本 2.0.4",
+  "full_install": {
+    "version": "2.0.0",
+    "format": "multi-part-inno",
+    "parts": 54,
+    "total_bytes": 15801287340,
+    "assets": [
+      {
+        "name": "MasterOfGarden_Offline_Setup.exe",
+        "size": 7595598,
+        "sha256": "e7601520e05d33725db152ec641fc12a068b759b50ec9f7c25df0da2a5155d71",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup.exe"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-1.bin",
+        "size": 292403968,
+        "sha256": "4d54d63fe9e0bef180f6688df38a0fe6989e5203527c1791e4a8546994e7c00d",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-1.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-10.bin",
+        "size": 300000000,
+        "sha256": "a295a2cfbab3b95317cc9929d1ba1e807d870d07acf7859ad36e791d8caa5e89",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-10.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-11.bin",
+        "size": 300000000,
+        "sha256": "ff1798cb3953b7a767eb907e5e5d90c4de136c54a868298177d2d174454acff6",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-11.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-12.bin",
+        "size": 300000000,
+        "sha256": "f862fa5fece64eb09cb776b8c5024a072c5adb232a49329237d8c2c708a0d0f3",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-12.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-13.bin",
+        "size": 300000000,
+        "sha256": "057e961c67ad62351cfd98ed300e348c26fc71e5f22764841cdc7dbda2814993",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-13.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-14.bin",
+        "size": 300000000,
+        "sha256": "56f8bc1dd0d9efe7e8b12d32cf2b0d4b0f4381e63f13ef7db763584ff9a2477d",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-14.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-15.bin",
+        "size": 300000000,
+        "sha256": "8e61a814fa4238641dcb835743c04690c946781e5a7666e4f938712a1eecc2d5",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-15.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-16.bin",
+        "size": 300000000,
+        "sha256": "a61710a88b1b23e65160da153c3a731d2fdaef068cf8351e93d179683ccde82c",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-16.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-17.bin",
+        "size": 300000000,
+        "sha256": "e13bd34b3cd26bc8443ac59f75ca01a78e87c279123c8ed59383dda2552eda3c",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-17.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-18.bin",
+        "size": 300000000,
+        "sha256": "7811678bdd3927fda24379633bdc72801a722d913da9ab15be2841edabf32eef",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-18.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-19.bin",
+        "size": 300000000,
+        "sha256": "1b715333c0b723cfe699576ab49d21edd7cb933787ec904dc4978bcaef13bf0f",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-19.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-2.bin",
+        "size": 300000000,
+        "sha256": "f2269670e9aee44799c744244cd2ea3912329015d3bf4bedb2607911bdf7ca2c",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-2.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-20.bin",
+        "size": 300000000,
+        "sha256": "4e403290ca47861335ee0e62eed2c9448eb0de01785347c250e9b634e0bd1f88",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-20.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-21.bin",
+        "size": 300000000,
+        "sha256": "b307230a18c243113e7cb747bcb876a2cc5872889f97cd09c86668f8a7748bb1",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-21.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-22.bin",
+        "size": 300000000,
+        "sha256": "ee420cfb65c2606a449817238aaacdd567b9b63c14abc96d832e0a8db21c6cd3",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-22.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-23.bin",
+        "size": 300000000,
+        "sha256": "774486f67f75620a7ecdc430f0b95da8946787cbae552b5b4ca48e06bc5fdf0f",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-23.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-24.bin",
+        "size": 300000000,
+        "sha256": "c5261bf24c3ec8a0799ec05ae4b68a2b06ce4ef4213bcc68a5cf32f79aad7be6",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-24.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-25.bin",
+        "size": 300000000,
+        "sha256": "6446f4aad074ea3154d04d552bde4eeab87023a2b42b50404b7158552c23d704",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-25.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-26.bin",
+        "size": 300000000,
+        "sha256": "4458c0c9feb24c2fc566473ad2386c1343c968fb376c2062c6138ba42b1d3369",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-26.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-27.bin",
+        "size": 300000000,
+        "sha256": "6f3f098059e79a5213c56cc712fe65e8453c3e225b9dfd9fb201a47550e2142d",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-27.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-28.bin",
+        "size": 300000000,
+        "sha256": "4cbe1b7378ab40812259d47c718564e545446e34f3233fdafafbd91ac0755faa",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-28.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-29.bin",
+        "size": 300000000,
+        "sha256": "fe93d0e05e41365bb4589990f2878d22fed97fdf5487ac62883c28dda39a7b66",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-29.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-3.bin",
+        "size": 300000000,
+        "sha256": "8205f59455ae81aa4aea2916f47e77fd4bfefa98259c4ca3ce985856f49b53d6",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-3.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-30.bin",
+        "size": 300000000,
+        "sha256": "438a2b7e633eee88290fc4dd17950e44288b8e8a7a2c3a3be05bcdc40133d8fe",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-30.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-31.bin",
+        "size": 300000000,
+        "sha256": "965785b8555f09c377513cbd64e1a7c2d035370d6f676841aa647320826a0576",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-31.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-32.bin",
+        "size": 300000000,
+        "sha256": "6161e13fd7f6912fda089ed17ca6785fb30fa9c7b7c7230725f4ed1632c21623",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-32.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-33.bin",
+        "size": 300000000,
+        "sha256": "3e2e50690cda1209b3fb12c0a348bc7fd3ac3eb887461b70e1aad61d57bfa133",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-33.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-34.bin",
+        "size": 300000000,
+        "sha256": "b3ce48b04368c291b1df50a2040ed68c209bca7a38a9c8f01bbf26d186644d8c",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-34.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-35.bin",
+        "size": 300000000,
+        "sha256": "a1962e64791a4024ec13380cad062c88fa22efe36ad79da5fc02047d9058e895",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-35.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-36.bin",
+        "size": 300000000,
+        "sha256": "5482544a74508e969b2f094c339b5b2de40b7585d11a047bea12b1779a49f054",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-36.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-37.bin",
+        "size": 300000000,
+        "sha256": "72747325c6418b81e95f36970cadd7fcbf6accce9b550562be49ebd9ebdb0be7",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-37.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-38.bin",
+        "size": 300000000,
+        "sha256": "fdd54a94663e3d69458754c6ab618c02bde0eb5b1f5db5affd503aa4073de643",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-38.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-39.bin",
+        "size": 300000000,
+        "sha256": "44bf679dc3a0103e8ad97c443a7362efc0d54901120df06930b7a3616f90f620",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-39.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-4.bin",
+        "size": 300000000,
+        "sha256": "50fabcbf54b583fb198d635cf1acadd09d4bead9be0ac623e46c9d660622a23c",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-4.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-40.bin",
+        "size": 300000000,
+        "sha256": "66b0d654964ede9b22f2aff8f27e720aec6f7ef79aed2c381f417edc619c8227",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-40.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-41.bin",
+        "size": 300000000,
+        "sha256": "c417dde354b56904af54793681aba4ce0bf6f8ca7f5c711bb5f6b477ec75f2e9",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-41.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-42.bin",
+        "size": 300000000,
+        "sha256": "85d7aab95c7b9dffc4adc19873aaccaccc7e4038195a0d849a13df3304a6d334",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-42.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-43.bin",
+        "size": 300000000,
+        "sha256": "9baa5000b0f334e452916752c67fab6b6bd1b9c58438db01fba1b962b9f1eb7e",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-43.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-44.bin",
+        "size": 300000000,
+        "sha256": "153807521b2ea92ec7100ed37802e1771620f474a96e58a61245a6b8afb9f094",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-44.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-45.bin",
+        "size": 300000000,
+        "sha256": "1682be89d4a85f108b7a6a5e3927756cb837f979e9e035b697b5d858898db84a",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-45.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-46.bin",
+        "size": 300000000,
+        "sha256": "29a084645b09d7991c493bf56991e62fced665dbd7aad81e0d0d76b7b99d217d",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-46.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-47.bin",
+        "size": 300000000,
+        "sha256": "d5787c2f58e3041eb2c9d87769f64b48ef6e7ade651065f61e11028dc362ef81",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-47.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-48.bin",
+        "size": 300000000,
+        "sha256": "77fd2b5ee06006e724365a18f22a98a86b58374214494719de1c419d028b3a0e",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-48.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-49.bin",
+        "size": 300000000,
+        "sha256": "d211289fd750f57a49338ca60c68c9bac82cd09cb78f1d469ab3c9fd7fd1b47c",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-49.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-5.bin",
+        "size": 300000000,
+        "sha256": "121568f8ef5f448111cde2de6589184e88627cd947affd0177af8032aca0e40e",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-5.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-50.bin",
+        "size": 300000000,
+        "sha256": "41d685ca8c757972effe1778036bf45f197e4a4eba500dc995839603302561ac",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-50.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-51.bin",
+        "size": 300000000,
+        "sha256": "f2b7f42e722d75485c93771e9b5c550ac04feba086a78cc3ae6dd3869b430ada",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-51.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-52.bin",
+        "size": 300000000,
+        "sha256": "c1bf21bd0b07971f6a3a2de07394f16a3e498a629d6d4da5c14dc88a88c4974b",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-52.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-53.bin",
+        "size": 201287774,
+        "sha256": "9efa289ee7a13d2ae59c8c5c11d9610d9b79bbecbbe8512f93c36d8daf8bb7f9",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-53.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-6.bin",
+        "size": 300000000,
+        "sha256": "4002335444a70c7c3fdfab6dbd537c4b5ccf625c38aaca7cdb8e9a1cccb7f4d8",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-6.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-7.bin",
+        "size": 300000000,
+        "sha256": "0fc947d4919a30c887e8abf0c1d160e6f19691efdb20ba6f2bf40b5423135b2d",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-7.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-8.bin",
+        "size": 300000000,
+        "sha256": "0aefbbe7f1559642a8af410092eaacc8e9cb5e8ba3aec8f318a1e49fee78b6e9",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-8.bin"
+      },
+      {
+        "name": "MasterOfGarden_Offline_Setup-9.bin",
+        "size": 300000000,
+        "sha256": "0dcb0fabd41dd3541c90712b69845a54f7cefce7d3e80c022e632ed45ff5ec20",
+        "url": "https://github.com/Wuwj1/mog-updates/releases/download/v2.0.0/MasterOfGarden_Offline_Setup-9.bin"
+      }
+    ]
+  }
 }
